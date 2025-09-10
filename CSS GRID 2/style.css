@@ -1,0 +1,19 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+
+
+#container{
+    display: grid;
+    grid-template-columns: 990px 990px;
+    height: 990px;
+    gap: 2px;
+}
+
+.item{
+    background-color: blueviolet;
+    
+}
